@@ -1,6 +1,6 @@
 ## Todo
-* Cloud KMSでVirgilを置き換え？
-* AWS Key Management Serviceでvirgilを代替できないか？FireaseもAWSに置き換え？？
+* <s>Cloud KMSでVirgilを置き換え？</s>
+* <s>AWS Key Management Serviceでvirgilを代替できないか？FireaseもAWSに置き換え？？</s>
 * マップメモのスタンプ機能（○、×、など猛禽凡例）
   * Web版
   * 点として書き出し
