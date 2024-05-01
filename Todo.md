@@ -1,11 +1,12 @@
 ## Todo
+* Cloud KMSでVirgilを置き換え？
+* AWS Key Management Serviceでvirgilを代替できないか？FireaseもAWSに置き換え？？
 * マップメモのスタンプ機能（○、×、など猛禽凡例）
   * Web版
   * 点として書き出し
   * 文字、写真スタンプ
 
 * スタンプ、ブラシ対応QGISスタイル
-
 * ペンで長文を書く時に枠の制限がある
 * Flatlistが全部読み込まないときがある。
 * Publicでの共同編集、作業分担と集約とか。
